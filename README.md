@@ -79,11 +79,4 @@ Unit tests are in `tests/src/Unit`. Also verify the configuration form and block
 actions using an ordinary editor account, not UID 1 or an administrator account
 that receives bypass permissions automatically.
 
-## Contribution status
-
-This is a candidate module, not a published Drupal.org project. The machine name
-is provisional; confirm availability and compare Layout Builder Advanced
-Permissions, Layout Builder Restrictions by Role, and Layout Builder Lock before
-creating a project. No Drupal.org acceptance or security coverage is implied.
-
 License: GPL-2.0-or-later. See LICENSE.txt.
