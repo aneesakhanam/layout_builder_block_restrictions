@@ -1,0 +1,7 @@
+layout_builder_block_restrictions.settings:
+  path: '/admin/config/content/layout-builder-block-restrictions'
+  defaults:
+    _form: '\Drupal\layout_builder_block_restrictions\Form\SettingsForm'
+    _title: 'Layout Builder Block Restrictions'
+  requirements:
+    _permission: 'administer layout builder block restrictions'

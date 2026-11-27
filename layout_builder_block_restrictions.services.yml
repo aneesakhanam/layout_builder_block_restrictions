@@ -1,0 +1,13 @@
+services:
+  layout_builder_block_restrictions.block_choices:
+    class: Drupal\layout_builder_block_restrictions\BlockChoices
+    arguments: ['@plugin.manager.block', '@entity_type.manager', '@plugin.manager.layout_builder.section_storage', '@context.repository', '@module_handler', '@theme.manager']
+  layout_builder_block_restrictions.policy:
+    class: Drupal\layout_builder_block_restrictions\Access\BlockPolicy
+    arguments: ['@config.factory', '@entity_type.manager']
+    tags:
+      - { name: access_check, applies_to: _layout_builder_block_restrictions }
+  layout_builder_block_restrictions.route_subscriber:
+    class: Drupal\layout_builder_block_restrictions\Routing\RouteSubscriber
+    tags:
+      - { name: event_subscriber }

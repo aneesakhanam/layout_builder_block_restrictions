@@ -1,0 +1,6 @@
+administer layout builder block restrictions:
+  title: 'Administer Layout Builder block restrictions'
+  restrict access: true
+bypass layout builder block restrictions:
+  title: 'Bypass Layout Builder block restrictions'
+  restrict access: true
