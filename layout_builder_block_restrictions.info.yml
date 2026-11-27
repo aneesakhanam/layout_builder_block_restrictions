@@ -1,0 +1,10 @@
+name: Layout Builder Block Restrictions
+type: module
+description: 'Restricts changes to selected Layout Builder blocks by user role.'
+package: Layout Builder
+core_version_requirement: ^10.3 || ^11
+configure: layout_builder_block_restrictions.settings
+dependencies:
+  - drupal:layout_builder
+  - drupal:block_content
+  - drupal:user

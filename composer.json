@@ -1,0 +1,9 @@
+{
+  "name": "drupal/layout_builder_block_restrictions",
+  "description": "Configurable role-based editing locks for Layout Builder blocks.",
+  "type": "drupal-module",
+  "license": "GPL-2.0-or-later",
+  "require": {
+    "drupal/core": "^10.3 || ^11"
+  }
+}
