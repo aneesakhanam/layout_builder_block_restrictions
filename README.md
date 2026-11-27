@@ -1,7 +1,7 @@
 # Layout Builder Block Restrictions
 
 Configure which roles cannot change selected blocks in Layout Builder. This
-standalone module has no ASU, Webspark, theme, or site-specific dependencies.
+standalone module has no theme or site-specific dependencies.
 
 ## Requirements and installation
 
@@ -54,8 +54,8 @@ Plugin rules match that plugin wherever it is placed; they are not scoped to one
 page. Individual reusable block rules match the block UUID, which must also
 exist on the destination site when importing configuration.
 
-Example: select **Sidebar Menu** and the **Editor** role to restrict all sidebar
-menu blocks of that type.
+Example: select the **Basic block** type and the **Editor** role to restrict all
+blocks of that type.
 
 ## Behavior
 
@@ -72,13 +72,6 @@ menu blocks of that type.
 - This is an editing workflow restriction, not an immutable-content mechanism.
   Full layout reset/revert, deleting the containing page, configuration import,
   custom code, and third-party layout operations are outside its scope.
-
-## Existing CFO module
-
-The CFO Sidebar Menu Access module is unchanged. If both modules are enabled,
-both sets of restrictions apply independently. After verifying equivalent rules,
-an administrator can uninstall the old module manually. No roles, blocks, or
-old settings are migrated or deleted automatically.
 
 ## Testing
 
